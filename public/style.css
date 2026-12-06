@@ -1,0 +1,11 @@
+h1{
+    color : red;
+}
+
+.bgimage{
+    background-image: url('/img/sfondo.jpg');
+    height: 500px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
